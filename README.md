@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Anish Nadkarni! 👋
 
-<!--
-**anishnadkarni8-web/anishnadkarni8-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-year B.Tech Computer Science Engineering student at **ITM College, Kharghar**.
 
-Here are some ideas to get you started:
+💻 A passionate tech enthusiast exploring the world of software development.
 
-- 🔭 I’m currently 1st year btech student.
-- 🌱 I’m currently building myself and learning coding language like python, java , html etc.
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with backend stuff.
-- 💬 Ask me about ...
-- 📫 How to reach me: ... through linkedin www.linkedin.com/in/anish-nadkarni
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ... i learn things very easily i love working on stuffs i love.
--->
+### 🚀 About Me
+- 🌱 Currently learning and improving my programming skills.
+- ⚙️ Interested in **Backend Development** and understanding how things work behind the scenes.
+- 💡 Curious about new technologies and love exploring how things work.
+- 🎯 Focused on building projects and strengthening my problem-solving skills.
+- 🤝 Open to collaborating on beginner-friendly projects and learning opportunities.
+
+### 💻 Current Interests
+- Backend Development
+- Programming & Data Structures
+- Web Development
+- Software Engineering
+
+### 📫 Let's Connect!
+Always open to learning, collaborating, and connecting with fellow developers!
+
+**"Learning every day, building one project at a time."** 🚀
